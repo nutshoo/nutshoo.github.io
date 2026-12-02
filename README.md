@@ -12,4 +12,4 @@ The website for Nutshoo LLC at https://nutshoo.com. Plain HTML and CSS, no frame
 
 Preview locally with `python3 -m http.server` from the repo root, then open http://localhost:8000.
 
-Rules: use relative links, and load nothing from other hosts except Cloudflare Web Analytics (the privacy policy names only GitHub, Cloudflare and Google Workspace). Everything in this repo is public. Don't edit or delete `CNAME`.
+Rules: use relative links (except in `404.html`, which GitHub Pages serves at any missing path, so it uses root links like `/assets/...`), and load nothing from other hosts except Cloudflare Web Analytics (the privacy policy names only GitHub, Cloudflare and Google Workspace). Everything in this repo is public. Don't edit or delete `CNAME`.

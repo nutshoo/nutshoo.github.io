@@ -67,6 +67,10 @@ h3 { font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; }
 .hero .art { flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; }
 .hero .art svg { width: 100%; max-width: 520px; height: auto; }
 
+/* 404 */
+.notfound .eyebrow { font-size: 14px; font-weight: 600; color: var(--pecan-text); letter-spacing: 0.04em; text-transform: uppercase; }
+.notfound .wrap { min-height: 60vh; }
+
 /* Apps */
 .section-head { display: flex; flex-direction: column; gap: 8px; max-width: 40em; margin-bottom: 32px; }
 .apps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; }
