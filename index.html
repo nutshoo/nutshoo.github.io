@@ -113,7 +113,11 @@
 <h2>Say hello</h2>
 <p class="muted">Questions, ideas or a bug to report? Email is the best way to reach us. For help with Recorda, see <a href="https://recorda.io/support/">recorda.io/support</a>.</p>
 </div>
-<a class="email" href="mailto:info@nutshoo.com">info@nutshoo.com</a>
+<div class="email-row">
+<a class="email" id="contact-address" href="mailto:info@nutshoo.com">info@nutshoo.com</a>
+<button type="button" class="copy-button" data-copy="info@nutshoo.com" aria-describedby="contact-address">Copy</button>
+<span class="visually-hidden" role="status" aria-live="polite" data-copy-status></span>
+</div>
 </div>
 </section>
 
@@ -133,5 +137,6 @@
 <p class="copyright">© 2026 Nutshoo LLC</p>
 </div>
 </footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
