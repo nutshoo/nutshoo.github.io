@@ -3,6 +3,8 @@
 @font-face { font-family: "Outfit"; font-weight: 500; font-style: normal; font-display: swap; src: url("fonts/Outfit-500.woff2") format("woff2"); }
 /* Recorda's own wordmark font, used only for the Recorda name (each app keeps its own look). */
 @font-face { font-family: "Montserrat Alternates"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/MontserratAlternates-Bold.woff2") format("woff2"); }
+/* Arkmila's wordmark font (Archivo 700 at 112% width), subset to the letters of its name and used only for it. */
+@font-face { font-family: "Archivo Arkmila"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/Archivo-Arkmila.woff2") format("woff2"); }
 @font-face { font-family: "Figtree"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/Figtree-400.woff2") format("woff2"); }
 @font-face { font-family: "Figtree"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/Figtree-600.woff2") format("woff2"); }
 
@@ -80,6 +82,7 @@ h3 { font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; }
 .app-card .icon { width: 72px; height: 72px; border-radius: 18px; border: 1px solid var(--line); background: #fff; flex: none; }
 .app-card .icon.placeholder { border: 2px dashed var(--line-strong); background: transparent; display: flex; align-items: center; justify-content: center; }
 .app-card .name-recorda { font-family: "Montserrat Alternates", var(--display); font-weight: 700; font-size: 26px; letter-spacing: 0; }
+.app-card .name-arkmila { font-family: "Archivo Arkmila", var(--display); font-weight: 700; font-size: 26px; letter-spacing: 0; }
 .app-card .meta { font-size: 15px; color: var(--ink-muted); }
 .app-card .eyebrow { font-size: 13px; font-weight: 600; color: var(--pecan-text); }
 .app-card .actions, .app-card .note { margin-top: auto; }

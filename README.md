@@ -8,7 +8,7 @@ The website for Nutshoo LLC at https://nutshoo.com. Plain HTML and CSS, no frame
 | `privacy/index.html` | Privacy policy for this site (each app has its own) |
 | `assets/site.css` | All styles; colors are custom properties from the brand foundation |
 | `assets/site.js` | The Copy button next to the email address (same script as recorda.io) |
-| `assets/fonts/` | Self-hosted Outfit 500 and Figtree 400/600, plus Montserrat Alternates Bold for the Recorda name only (`.woff2`, OFL licenses alongside) |
+| `assets/fonts/` | Self-hosted Outfit 500 and Figtree 400/600, plus Montserrat Alternates Bold for the Recorda name only and Archivo Bold (subset to the letters of "Arkmila") for the Arkmila name only (`.woff2`, OFL licenses alongside) |
 | `brand/` | Master logo and favicon files, used by the pages too |
 
 Preview locally with `python3 -m http.server` from the repo root, then open http://localhost:8000.
